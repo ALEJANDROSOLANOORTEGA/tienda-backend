@@ -1,0 +1,13 @@
+{
+  "name": "tienda-backend",
+  "version": "1.0.0",
+  "description": "Backend local de la tienda URBN LAB (Fase 2, sin dependencias nativas)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

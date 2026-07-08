@@ -1,0 +1,34 @@
+[
+  {
+    "fecha": "2026-07-08T02:42:40.430Z",
+    "items": [
+      {
+        "productoId": "p011",
+        "color": "Negro",
+        "talla": "XG",
+        "cantidad": 1
+      },
+      {
+        "productoId": "p002",
+        "color": "Negro",
+        "talla": "G",
+        "cantidad": 1
+      }
+    ],
+    "total": 998,
+    "estado": "pagado"
+  },
+  {
+    "fecha": "2026-07-08T02:50:47.754Z",
+    "items": [
+      {
+        "productoId": "p001",
+        "color": "Crema",
+        "talla": "M",
+        "cantidad": 1
+      }
+    ],
+    "total": 699,
+    "estado": "pagado"
+  }
+]
